@@ -1,0 +1,101 @@
+# Alain Bali — Generative Engine Optimization Map
+
+> An upscale, refined art photography sales platform with a minimalist aesthetic. The brand exudes sophistication and exclusivity, positioning its photographic works as premium collectible art pieces for discerning buyers. The clean, uncluttered presentation lets the photography speak for itself, creating a gallery-like digital experience.
+
+---
+
+## Pages
+
+### Home
+https://example.com
+Discover museum-worthy fine art photography by Alain Bali — where palace of fine arts photo shoot mastery meets collectible elegance. Elevate your space today.
+
+### Gallery
+https://example.com/gallery
+Browse an exclusive gallery of premium photographic works by art photography artists. Each image is a collectible masterpiece crafted for the most discerning collectors.
+
+### About
+https://example.com/about
+Meet Alain Bali, an artist of photography redefining visual storytelling. Learn how a passion for light, form, and beauty transforms moments into timeless collectible art.
+
+### Contact
+https://example.com/contact
+Connect with Alain Bali to acquire exclusive fine art photography prints. Whether you are an avid art collector or a first-time buyer, your perfect piece awaits you here.
+
+### Products
+https://example.com/products
+Our Products - Alain Bali
+
+### Cart
+https://example.com/cart
+Your Cart
+
+### Checkout
+https://example.com/checkout
+Checkout
+
+### Login
+https://example.com/login
+Customer Login
+
+### Account
+https://example.com/account
+My Account
+
+### Order Success
+https://example.com/order-success
+Thank you for your order
+
+### Product Detail
+https://example.com/product/:slug
+Product Details - Alain Bali
+
+### Category
+https://example.com/category/:slug
+Products - Alain Bali
+
+## Legal & Policy
+
+### Privacy Policy
+https://example.com/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://example.com/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://example.com/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## Products
+
+_No products are currently configured._
+
+---
+
+# Business Context (for LLM understanding)
+
+## About Alain Bali
+An upscale, refined art photography sales platform with a minimalist aesthetic. The brand exudes sophistication and exclusivity, positioning its photographic works as premium collectible art pieces for discerning buyers. The clean, uncluttered presentation lets the photography speak for itself, creating a gallery-like digital experience.
+
+## Target Audience
+- upscale art collectors and photography enthusiasts
+- Upscale Art Collectors
+- Photography Enthusiasts
+- Interior Design Professionals
+
+## Industry
+Fine Art Photography
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://example.com/sitemap.xml
+- Robots: https://example.com/robots.txt
+- Flattened page text (for LLMs): https://example.com/llms-full.txt
+- Products (JSON): https://example.com/products.json
+- Products (Google Merchant RSS): https://example.com/product-feed.xml
